@@ -5,12 +5,12 @@ from packages.triplet_generator import TripletGenerator
 from packages.dataset_manager import DatasetManager
 
 def main():
+    pass
     """
     Main function to orchestrate the triplet dataset generation pipeline.
     """
     # --- Configuration ---
-    # TODO: Add all 22 of your markdown file paths to this list
-    input_md_files = [f for f in os.listdir() if f.endswith('.md')]
+    input_md_files = [f"data/{f}" for f in os.listdir("data/") if f.endswith('.md')]
 
     output_jsonl_file = 'triplets_dataset.jsonl'
 

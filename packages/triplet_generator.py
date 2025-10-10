@@ -7,10 +7,10 @@ import time
 # --- Configuration ---
 # This setup is now self-contained within the class that needs it.
 try:
-    api_key = os.environ.get("GOOGLE_API_KEY")
-    if not api_key:
-        raise ValueError("GOOGLE_API_KEY environment variable not found.")
-    genai.configure(api_key=api_key)
+    # api_key = os.environ.get("GOOGLE_API_KEY")
+    # if not api_key:
+        # raise ValueError("GOOGLE_API_KEY environment variable not found.")
+    genai.configure(api_key="AIzaSyC62-7DJ4kXpGR-EX5M6wmF8BekjaxEXd0")
 except ValueError as e:
     print(e)
     print("Please set your GOOGLE_API_KEY environment variable and restart the script.")
@@ -20,7 +20,7 @@ class TripletGenerator:
     """
     Handles the generation of triplets using a generative AI model.
     """
-    def __init__(self, model_name='gemini-1.5-flash'):
+    def __init__(self, model_name='gemini-flash-latest'):
         """
         Initializes the TripletGenerator with a specific model.
         Args:
